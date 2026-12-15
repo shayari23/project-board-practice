@@ -1,3 +1,12 @@
+
+---
+name: Task
+about: Create a new task or assignment
+title: "[TASK] "
+labels: task
+assignees: ""
+---
+
 ## Requirement
 Describe what needs to be done.
 
